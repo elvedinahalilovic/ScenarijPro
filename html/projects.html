@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="bs">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ScenarijPro</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="projects.css" />
+  </head>
+  <body>
+    <div class="app">
+
+      <aside class="sidebar">
+        <div class="logo">ScenarijPro</div>
+
+        <nav class="nav">
+          <a class="nav__item nav__item--active" href="#">Projekti</a>
+          <a class="nav__item" href="#">Statistika</a>
+          <a class="nav__item" href="#">Postavke</a>
+        </nav>
+
+        <hr class="divider" />
+
+        <div class="profile">
+          <div class="user">U</div>
+          <div class="profile__meta">
+            <div class="profile__name">Alex Writer</div>
+            <div class="profile__role">Pro member</div>
+          </div>
+        </div>
+      </aside>
+
+    
+      <main class="content">
+        <header class="topbar">
+          <h1>Svi scenariji</h1>
+          <div class="actions">
+            <label class="search">
+              <input type="search" placeholder="Pretraga" aria-label="Pretraga" />
+            </label>
+            <button class="btn btn-primary">+ Novi projekat</button>
+          </div>
+        </header>
+
+   
+        <section class="grid">
+          <!-- Kartica 1 (aktivna) -->
+          <div class="card card--active">
+             <span class="badge">Aktivan</span>
+            <h2 class="scene__title">SVEMIRSKA ODYSEJA</h2>
+            <p class="scene__meta">Sci-Fi · Dugometražni film</p>
+            <div class="scene__facts">
+              <div><b>Status:</b> Druga verzija</div>
+              <div><b>Broj stranica:</b> 112</div>
+              <div><b>Vrijeme posljednje izmjene:</b> 04.11.2025. u 21:15</div>
+            </div>
+          </div>
+
+          <!-- Kartica 2 -->
+           <div class="card">
+            <h2 class="scene__title">MRAČNI KANJON</h2>
+            <p class="scene__meta">Triler · Serija</p>
+            <div class="scene__facts">
+              <div><b>Status:</b> Outline završen</div>
+              <div><b>Broj stranica:</b> 64</div>
+              <div><b>Vrijeme posljednje izmjene:</b> 28.10.2025. u 10:40</div>
+            </div>
+          </div>
+
+          <!-- Kartica 3 -->
+          <div class="card">
+            <h2 class="scene__title">KOMEDIJA U 3 ČINA</h2>
+            <p class="scene__meta">Komedija · Pozorišna predstava</p>
+            <div class="scene__facts">
+              <div><b>Status:</b> Prva verzija</div>
+              <div><b>Broj stranica:</b> 78</div>
+              <div><b>Vrijeme posljednje izmjene:</b> 15.10.2025. u 18:05</div>
+            </div>
+          </div>
+
+          <!-- Novi scenarij -->
+          <div class="card card--new">
+            <div class="plus">+</div>
+            <p class="new__text">Kreiraj novi scenarij</p>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
