@@ -1,0 +1,155 @@
+:root {
+  --bg: #f5f6fa;
+  --sidebar: #f8f9fb;
+  --text: #333;
+  --muted: #6b7280;
+  --brand: #5B3FFF;
+  --brand-700: #4a34d0;
+  --white: #fff;
+  --card: #fff;
+  --radius: 14px;
+  --shadow: 0 2px 8px rgba(0,0,0,.05);
+}
+
+
+body {
+  margin: 0;
+  background: var(--bg);
+  font-family: "Poppins", "Inter", sans-serif;
+  color: var(--text);
+}
+
+/* Layout */
+.app { display: flex; min-height: 100vh; }
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background: var(--sidebar);
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.logo {
+  font-weight: 700;
+  font-size: 22px;
+  color: #2543ff;
+}
+
+
+.nav { display: grid; gap: 8px; }
+.nav__item {
+  text-decoration: none;
+  color: var(--text);
+  padding: 10px 12px;
+  border-radius: 10px;
+}
+.nav__item--active {
+  background: var(--brand);
+  color: var(--white);
+}
+.nav__item:hover:not(.nav__item--active) {
+  background: #e7e7ff;
+}
+.divider {
+border: 0; height: 1px; background: #e5e7eb; margin: 8px 0 4px;
+}
+
+.profile { display: flex; align-items: center; gap: 12px; }
+.user {
+  width: 40px; height: 40px;
+  background: var(--text);
+  color: var(--white);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+}
+.profile__name { font-weight: 600; }
+.profile__role { font-size: 13px; color: var(--muted); }
+
+/* Glavni sadržaj */
+.content { flex: 1; padding: 28px 28px 40px; }
+.topbar {
+  display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px;
+}
+.topbar h1 { font-size: 26px; margin: 0; }
+
+.actions { display: flex; align-items: center; gap: 12px; }
+.search input {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: var(--white);
+}
+.btn {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn-primary {
+  background: var(--brand);
+  color: var(--white);
+}
+.btn-primary:hover { background: var(--brand-700); }
+
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+.card {
+  background: #fff; padding: 20px; border-radius: var(--radius);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  position: relative; transition: 0.2s;
+  border: 1px solid #ECEEF3;                  
+}
+p { font-size: 14px; line-height: 1.5; }
+h2 { font-weight: 600; margin-bottom: 6px; font-size: 16px; text-transform: uppercase; letter-spacing: .3px; }
+
+.card:hover { 
+  transform: translateY(-2px); /* dodano radi ljepseg izgleda*/
+  box-shadow: var(--shadow); }
+
+.scene__title { 
+  margin: 0 0 6px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.scene__meta {
+  color: #555;
+  margin-bottom: 12px;
+}
+.scene__facts { display: grid; gap: 4px; font-size: 14px; } 
+/*.fact b { font-weight: 700; }*/
+
+.card--active {
+  position: relative;
+}
+.badge {
+  position: absolute;
+  top: 10px; right: 12px;
+  background: var(--brand);
+  color: var(--white);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 999px;
+}
+.card--new {
+  border: 2px dashed #cfd3e1;
+  text-align: center;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  color: #555;
+  padding: 28px;
+}
+.plus { font-size: 40px; font-weight: 600; margin-bottom: 8px; }
+
+@media (max-width: 749px) {
+  .app { flex-direction: column; }
+  .sidebar { width: 100%; }
+  .grid { grid-template-columns: 1fr; }
+  .content { padding: 20px; }
+}
