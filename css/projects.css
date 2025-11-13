@@ -1,19 +1,17 @@
 :root {
-  --bg: #f5f6fa;
   --sidebar: #f8f9fb;
   --text: #333333;
   --muted: #6b7280;
-  --brand: #5B3FFF;
-  --brand-700: #4a34d0;
   --white: #ffffff;
   --card: #ffffff;
   --radius: 14px;
   --shadow: 0 2px 8px rgba(0,0,0,.05);
 }
-
+*{ box-sizing: border-box; }
+html, body { height: 100%; }
 body {
   margin: 0;
-  background: var(--bg);
+  background: #f5f6fa;
   font-family: "Poppins", "Inter", sans-serif;
   color: var(--text);
 }
@@ -61,7 +59,10 @@ body {
 }
 
 .divider {
-border: 0; height: 1px; background: #e5e7eb; margin: 8px 0 4px;
+border: 0; 
+height: 1px; 
+background: #e5e7eb; 
+margin: 8px 0 4px;
 }
 
 .profile { display: flex; align-items: center; gap: 12px; }
@@ -83,16 +84,16 @@ border: 0; height: 1px; background: #e5e7eb; margin: 8px 0 4px;
   color: var(--muted); }
 
 .content { flex: 1; padding: 28px 28px 40px; }
-.topbar {
+.svi-scenarij {
   display: flex; 
   justify-content: space-between; 
   align-items: center; 
   margin-bottom: 22px;
   gap: 16px;
 }
-.topbar h1 { font-size: 26px; margin: 0; }
+.svi-scenarij h1 { font-size: 26px; margin: 0; }
 
-.actions { display: flex; align-items: center; gap: 12px; }
+.search-btn { display: flex; align-items: center; gap: 12px; }
 .search input {
   border: 1px solid #e5e7eb;
   border-radius: 10px;
@@ -105,11 +106,11 @@ border: 0; height: 1px; background: #e5e7eb; margin: 8px 0 4px;
   padding: 10px 14px;
   font-weight: 600;
   cursor: pointer;
-  background: var(--brand);
+  background: #5B3FFF;
   color: var(--white);
 }
 
-.btn:hover { background: var(--brand-700); }
+.btn:hover { background:  #4a34d0;}
 
 .grid {
   display: grid;
@@ -143,10 +144,11 @@ p { font-size: 14px; line-height: 1.5; }
   font-size: 14px; } 
 
 
-.card--active {
+.card-aktivan {
   position: relative;
+  border: 1px solid #5b3fff;
 }
-.badge {
+.aktivan {
   position: absolute;
   top: 18px; right: 12px;
   background: #f3f0ff;
@@ -160,7 +162,8 @@ p { font-size: 14px; line-height: 1.5; }
   background-color: #f4f4ff;
   border: 2px dashed #cfd3e1;
   text-align: center;
-  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  display: flex; flex-direction: column; 
+  align-items: center; justify-content: center;
   color: #555;
   padding: 28px;
 }
@@ -176,9 +179,13 @@ p { font-size: 14px; line-height: 1.5; }
   width: 100%; }
 .content { 
   padding: 20px 16px 28px; }
-.topbar { 
-  align-items: start; gap: 10px; flex-direction: column; }
-.actions { 
-  width: 100%; display: grid; grid-template-columns: 1fr auto; gap: 8px; }
+.svi-scenarij { 
+  align-items: start; gap: 10px; 
+  flex-direction: column; }
+.search-btn { 
+  width: 100%; 
+  display: grid; 
+  grid-template-columns: 1fr auto; 
+  gap: 8px; }
 .grid { grid-template-columns: 1fr; }
 }
