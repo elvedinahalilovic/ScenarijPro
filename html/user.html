@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ScenarijPro</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="user.css" />
+</head>
+<body>
+  <main class="form">
+    <form class="postavke-form" action="#" method="post" novalidate>
+
+      <header class="form-header">
+        <h1>Postavke korisničkog računa</h1>
+        <hr class="blue-line" />
+        <p class="txt">
+          <em>Upravljajte vašim korisničkim računom, sigurnosnim postavkama i notifikacijama</em>
+        </p>
+      </header>
+
+      <section class="card card-info">
+        <h2>Podaci o korisničkom računu</h2>
+        <div class="grid">
+          <label for="fullName">Ime i prezime</label>
+          <input id="fullName" name="fullName" type="text" placeholder="John Doe" />
+
+          <label for="email">Email adresa</label>
+          <input id="email" name="email" type="email" placeholder="john.doe@example.com" />
+
+          <label for="numPerPage">Broj elemenata po stranici</label>
+          <input id="numPerPage" name="numPerPage" type="number" inputmode="numeric" min="1" max="100" step="1" placeholder="25" />
+        </div>
+      </section>
+
+      <section class="card card-security">
+        <h2>Sigurnosne postavke</h2>
+        <div class="grid">
+          <label for="noviPass">Nova šifra</label>
+          <input id="noviPass" name="noviPass" type="password" placeholder="********" />
+
+         <div class="checkbox-dio">
+            <input id="Two-Factor" name="Two-Factor" type="checkbox" />
+            <label class="checkbox-txt" for="Two-Factor">Omogući Two-Factor Authentication (2FA)</label>
+          
+          </div> 
+        </div>
+        </section>
+
+      <section class="card card-success">
+        <h2>Notifikacije</h2>
+        <div class="grid">
+          <label>Preferirani način komunikacije</label>
+          <div class="radio-group" role="radiogroup" aria-label="Preferirani način komunikacije">
+            <label class="radio">
+              <input type="radio" name="contact" value="email" checked />
+              <span>Email</span>
+            </label>
+            <label class="radio">
+              <input type="radio" name="contact" value="sms" />
+              <span>SMS (Text)</span>
+            </label>
+            <label class="radio">
+              <input type="radio" name="contact" value="none" />
+              <span>None</span>
+            </label>
+          </div>
+
+          <label for="freq">Notification frequency</label>
+          <select id="freq" name="freq">
+            <option value="daily" selected>Daily</option>
+            <option value="weekly">Weekly</option>
+            <option value="monthly">Monthly</option>
+            <option value="never">Never</option>
+          </select>
+        </div>
+      </section>
+
+       <div class="divider"></div>
+      <div class="promjena">
+        <button class="save">Spasi promjene</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
