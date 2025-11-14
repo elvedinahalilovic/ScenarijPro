@@ -1,0 +1,161 @@
+:root{
+  --card: #FFFFFF;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --blue: #5B3FFF;  
+  --blue-700: #4a34d0;  
+  --border: #E5E7EB;
+  --shadow: 0 8px 24px rgba(0,0,0,.08);
+}
+
+*{ box-sizing: border-box; }
+html, body { height: 100%; }
+body{
+  margin: 0;
+  background: #F5F6FA;
+  color: var(--text);
+  font-family: "Poppins", system-ui, sans-serif;
+  line-height: 1.5;
+}
+.form{
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 24px; 
+}
+.postavke-form{
+  max-width: 840px;
+  background: var(--card);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  padding: 24px;
+}
+
+.form-header h1{
+  margin: 0 0 6px;
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+}
+.blue-line{
+  height: 3px;
+  background: var(--blue);
+  border: 0;
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto 10px;
+}
+.form-header .txt{
+  text-align: center;
+  color: var(--muted);
+  margin: 0 0 18px;
+}
+
+.card{
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  background: #fff;
+}
+.card h2{
+  margin: 0 0 12px;
+  font-size: 18px;
+  font-weight: 700;
+}
+.card-info{ background:#EEF2FF;  }
+.card-security{ background: #FFEFEF;  }
+.card-success{ background: #E6FFFA; }
+
+.hint{
+  margin: 6px 2px 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+.grid{
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  align-items: center;
+  gap: 10px 16px;
+}
+.grid > label {
+    font-size: 14px;
+    color: #424650;
+}
+.card-info h2 {
+  color: #1f2b6d; 
+}
+.card-security h2 {
+  color:#e75757; 
+}
+.card-success h2 {
+  color:#42ab94; 
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"]{
+  width: 100%;
+  border: 2px solid #beb5f1;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font: inherit;
+  background: #fff;
+}
+input[type="password"]{
+    width: 100%;
+  border: 2px solid #f3b9b9;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font: inherit;
+  background: #fff;
+}
+select{
+    width: 100%;
+    border: 2px solid #baf7ea;
+    border-radius: 10px;
+    padding: 10px 12px;
+    font: inherit;
+    background: #fff; 
+}
+input::placeholder{ color: #a0a6b2; }
+
+.checkbox-txt{   font-size: 14px;
+    color:#424650; }
+.checkbox-dio{ grid-column: 1 / -1;      
+    display: flex;
+    align-items: center;
+    gap: 8px; }
+.radio-group{
+  display: flex; flex-wrap: wrap; gap: 14px;
+}
+.radio{
+  display: inline-flex; 
+  align-items: center; gap: 8px;
+  font-size: 14px;
+}
+.divider{
+  border: 0;
+  height: 1px;
+  background: var(--border);
+  margin: 14px 0;
+}
+.promjena{ display: flex; justify-content: center; }
+.save{
+  background: var(--blue);
+  color: #fff;
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 22px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color .15s ease;
+}
+.save:hover{ background: var(--blue-700); }
+@media (max-width: 750px){
+  .grid{
+    grid-template-columns: 1fr;
+  }
+  .postavke-form{ padding: 18px; }
+}
