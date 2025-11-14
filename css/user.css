@@ -1,9 +1,7 @@
 :root{
   --card: #FFFFFF;
   --text: #1f2937;
-  --muted: #6b7280;
-  --blue: #5B3FFF;  
-  --blue-700: #4a34d0;  
+  --blue: #5B3FFF;   
   --border: #E5E7EB;
   --shadow: 0 8px 24px rgba(0,0,0,.08);
 }
@@ -48,7 +46,7 @@ body{
 }
 .form-header .txt{
   text-align: center;
-  color: var(--muted);
+  color: #6b7280;
   margin: 0 0 18px;
 }
 
@@ -70,7 +68,7 @@ body{
 
 .hint{
   margin: 6px 2px 0;
-  color: var(--muted);
+  color: #6b7280;
   font-size: 13px;
 }
 .grid{
@@ -82,9 +80,10 @@ body{
 .grid > label {
     font-size: 14px;
     color: #424650;
+     font-weight: 500;
 }
 .card-info h2 {
-  color: #1f2b6d; 
+  color: #4f588a; 
 }
 .card-security h2 {
   color:#e75757; 
@@ -150,9 +149,7 @@ input::placeholder{ color: #a0a6b2; }
   padding: 12px 22px;
   font-weight: 700;
   cursor: pointer;
-  transition: background-color .15s ease;
 }
-.save:hover{ background: var(--blue-700); }
 @media (max-width: 750px){
   .grid{
     grid-template-columns: 1fr;
