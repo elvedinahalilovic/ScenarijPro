@@ -11,10 +11,10 @@
 </head>
 <body>
 
+
   <header class="header">
     <div class="header-left">
-      <a class="nazad-btn" href="#">
-       
+      <a class="nazad-btn" href="projects.html">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
           <path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
@@ -37,48 +37,97 @@
   <div class="layout">
 
     <aside class="sidebar">
-            <h2 class="sidebar-title">Scene <span class="broj-scena">(3)</span></h2>
-            <ol class="scene-list">
-                <li class="scene active">
-                    <div class="scene-title">
-                        <span>1.</span>
-                        <span>PARK – JUTRO</span>
-                    </div>
-                    <div class="scene-stranice">(5/8)</div>
-                </li>
-                <li class="scene">
-                    <div class="scene-title">
-                        <span>2.</span>
-                        <span>KUĆA – DAN</span>
-                    </div>
-                    <div class="scene-stranice">(3/8)</div>
-                </li>
-                <li class="scene">
-                    <div class="scene-title">
-                        <span>3.</span>
-                        <span>SOBA – NOĆ</span>
-                    </div>
-                    <div class="scene-stranice">(2/8)</div>
-                </li>
-            </ol>
-        </aside>
-
+      <h2 class="sidebar-title">Scene <span class="broj-scena">(3)</span></h2>
+      <ol class="scene-list">
+        <li class="scene active">
+          <div class="scene-title">
+            <span>1.</span>
+            <span>PARK – JUTRO</span>
+          </div>
+          <div class="scene-stranice">(5/8)</div>
+        </li>
+        <li class="scene">
+          <div class="scene-title">
+            <span>2.</span>
+            <span>KUĆA – DAN</span>
+          </div>
+          <div class="scene-stranice">(3/8)</div>
+        </li>
+        <li class="scene">
+          <div class="scene-title">
+            <span>3.</span>
+            <span>SOBA – NOĆ</span>
+          </div>
+          <div class="scene-stranice">(2/8)</div>
+        </li>
+      </ol>
+    </aside>
+ 
     <main class="editor">
+ 
+        <div class="editor-toolbar">
+          <div class="editor-toolbar-left">
+            <button id="btnBold" class="toolbar-btn"><b>bold</b></button>
+            <button id="btnItalic" class="toolbar-btn"><i>italic</i></button>
+            <button id="btnUnderline" class="toolbar-btn"><u>underline</u></button>
+          </div>
+          <div class="editor-toolbar-right">
+            <button id="btnBrojRijeci" class="toolbar-btn">Broj riječi</button>
+            <button id="btnUloge" class="toolbar-btn">Uloge</button>
+            <button id="btnPogresne" class="toolbar-btn">Pogrešne uloge</button>
+            <button id="btnGrupe" class="toolbar-btn">Grupe uloga</button>
+            <button id="btnScenarij" class="toolbar-btn">Scenarij uloge</button>
+            <button id="btnBrojLinija" class="toolbar-btn">Broj linija</button>
+          </div>
+        </div>
+      
+
       <article class="papir">
         <h3 class="scene-txt">EXT. PARK – JUTRO</h3>
-        <p>
-          Emina hoda stazom kroz park, držeći ruke u džepovima kaputa. Vjetar nosi lišće, a ona izgleda izgubljeno u mislima.
-          Na trenutak se spotakne o kamen i nasmije se sama sebi.
-        </p>
-        <p>
-          Gleda u kovertu koju još nije otvorila. Ispred nje su djeca koja se igraju.
-        </p>
-        <p>
-          Ljudi prolaze, a ona gleda prema nebu kao da traži odgovor.
-        </p>
+        <div id="divEditor" class="editor-area" contenteditable="true">
+       
+EXT. PARK - DAY
+
+EMINA hoda stazom kroz park, držeći ruke u džepovima kaputa. Vjetar nosi lišće, a ona izgleda izgubljeno u mislima.
+Na trenutak se spotakne o kamen i nasmije se sama sebi.
+
+EMINA
+(neodlučno)
+Treba li da otvorim ovo pismo?
+
+TIN
+(glasno)
+Hej, čekaj! Gdje si pošla?
+
+TIM
+(šaljivo)
+TIN, opet mijenjaš planove u zadnji tren.
+
+TIN
+(nervozno)
+Nisam ja, samo sam mislio da bi bilo bolje razgovarati kasnije.
+
+EMINA
+Okrene se prema njima.
+Ne mora sve da se rješava sad.
+
+TIN
+(nervozno)
+Nisam ja, samo sam mislio da bi bilo bolje razgovarati kasnije.
+
+TIN
+(nervozno)
+Nisam ja, samo sam mislio da bi bilo bolje razgovarati kasnije.
+
+EMINA se blago nasmije i sklanja pismo u džep.
+
+        </div>
+        <div id="poruke" class="editor-info"></div>
       </article>
     </main>
   </div>
 
+<script src="EditorTeksta.js"></script>
+<script src="editor.js"></script>
 </body>
 </html>
