@@ -160,6 +160,13 @@ body{
 }
 
 .papir p{ margin: 0 0 1.5em; }
+.wt-line{
+  padding: 2px 0;
+  min-height: 20px;
+}
+.wt-line:empty::before{
+  content: " ";
+}
 
 
 @media (max-width: 750px){

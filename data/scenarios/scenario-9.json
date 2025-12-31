@@ -1,0 +1,11 @@
+{
+  "id": 9,
+  "title": "conflict test",
+  "content": [
+    {
+      "lineId": 1,
+      "nextLineId": null,
+      "text": "Hello BOB (still here)"
+    }
+  ]
+}

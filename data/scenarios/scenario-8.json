@@ -1,0 +1,16 @@
+{
+  "id": 8,
+  "title": "Moj test scenario",
+  "content": [
+    {
+      "lineId": 1,
+      "nextLineId": 2,
+      "text": "TrecaElvedinaa: ovo je replika"
+    },
+    {
+      "lineId": 2,
+      "nextLineId": null,
+      "text": "scenarij. Zelim napraviti liniju sa vise od 20 rijeci, jer tada moram dobiti dvije linije u editoru."
+    }
+  ]
+}

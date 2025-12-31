@@ -1,0 +1,16 @@
+{
+  "id": 11,
+  "title": "Neimenovani scenarij",
+  "content": [
+    {
+      "lineId": 1,
+      "nextLineId": 2,
+      "text": "Elvedina je upisala prvu liniju teksta Zelim spasiti i drugu liniju teksta Moram mati rijeci kkao bih imala dvije linije"
+    },
+    {
+      "lineId": 2,
+      "nextLineId": null,
+      "text": "teksta"
+    }
+  ]
+}

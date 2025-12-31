@@ -7,7 +7,7 @@
 
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="writing.css">
+  <link rel="stylesheet" href="/css/writing.css">
 </head>
 <body>
 
@@ -30,7 +30,12 @@
     </div>
 
     <div class="header-right">
-      <button class="spasi-btn">SPASI</button>
+      <button id="btnSpasi" class="spasi-btn">SPASI</button>
+      <button id="btnCreateScenario" class="btn">Novi scenarij</button>
+      <button id="btnLoadScenario" class="btn">LOAD</button>
+      <button id="btnLik" class="btn">Lik</button>
+      <button id="btnLockLik" class="toolbar-btn">Lock lik</button>
+
     </div>
   </header>
 
@@ -126,8 +131,9 @@ EMINA se blago nasmije i sklanja pismo u džep.
       </article>
     </main>
   </div>
+<script src="/js/EditorTeksta.js"></script>
+<script src="/js/PoziviAjax.js"></script>
+<script src="/js/editor.js"></script>
 
-<script src="EditorTeksta.js"></script>
-<script src="editor.js"></script>
 </body>
 </html>
