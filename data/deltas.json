@@ -1,188 +1,57 @@
 [
   {
-    "scenarioId": 6,
-    "type": "line_update",
-    "lineId": 1,
-    "nextLineId": null,
-    "content": "Upisan novi tekst.",
-    "timestamp": 1766689625
-  },
-  {
-    "scenarioId": 6,
-    "type": "line_update",
-    "lineId": 1,
-    "nextLineId": null,
-    "content": "Upisan novi tekst.",
-    "timestamp": 1766689812
-  },
-  {
-    "scenarioId": 6,
-    "type": "line_update",
-    "lineId": 1,
-    "nextLineId": null,
-    "content": "Upisan novi tekst. Upisana i druga linija.",
-    "timestamp": 1766689836
-  },
-  {
-    "scenarioId": 7,
-    "type": "line_update",
-    "lineId": 1,
-    "nextLineId": null,
-    "content": "Upisala sam prvu liniju.",
-    "timestamp": 1766755423
-  },
-  {
-    "scenarioId": 8,
+    "scenarioId": 1,
     "type": "line_update",
     "lineId": 1,
     "nextLineId": 2,
-    "content": "Ovo je test teksta koji bi mogao imati vise od dvadeset rijeci da provjerimo wrap i dodavanje novih linija u",
-    "timestamp": 1766773510
+    "content": "NARATOR: Sunce je polako zalazilo nad starim gradom.",
+    "timestamp": 1736520000
   },
   {
-    "scenarioId": 8,
+    "scenarioId": 1,
     "type": "line_update",
     "lineId": 2,
+    "nextLineId": 3,
+    "content": "ALICE: Jesi li siguran da je ključ ostao u biblioteci?",
+    "timestamp": 1736520010
+  },
+  {
+    "scenarioId": 1,
+    "type": "line_update",
+    "lineId": 3,
+    "nextLineId": 4,
+    "content": "BOB: To je posljednje mjesto gdje sam ga vidio prije nego što je pala noć.",
+    "timestamp": 1736520020
+  },
+  {
+    "scenarioId": 1,
+    "type": "line_update",
+    "lineId": 4,
+    "nextLineId": 5,
+    "content": "ALICE: Moramo požuriti prije nego što čuvar zaključa glavna vrata.",
+    "timestamp": 1736520030
+  },
+  {
+    "scenarioId": 1,
+    "type": "line_update",
+    "lineId": 5,
+    "nextLineId": 6,
+    "content": "BOB: Čekaj, čuješ li taj zvuk iza polica?",
+    "timestamp": 1736520040
+  },
+  {
+    "scenarioId": 1,
+    "type": "line_update",
+    "lineId": 6,
     "nextLineId": null,
-    "content": "scenarij",
-    "timestamp": 1766773510
+    "content": "NARATOR: Iz sjene se polako pojavila nepoznata figura.",
+    "timestamp": 1736520050
   },
   {
-    "scenarioId": 8,
-    "type": "line_update",
-    "lineId": 1,
-    "nextLineId": 2,
-    "content": "delta izmjena 1",
-    "timestamp": 1766778275
-  },
-  {
-    "scenarioId": 8,
-    "type": "line_update",
-    "lineId": 1,
-    "nextLineId": 2,
-    "content": "Amir: ovo je replika",
-    "timestamp": 1766779086
-  },
-  {
-    "scenarioId": 8,
+    "scenarioId": 1,
     "type": "char_rename",
-    "oldName": "Amir",
-    "newName": "Lejla",
-    "timestamp": 1766779129
-  },
-  {
-    "scenarioId": 9,
-    "type": "line_update",
-    "lineId": 1,
-    "nextLineId": null,
-    "content": "Hello ALICE",
-    "timestamp": 1766786038
-  },
-  {
-    "scenarioId": 9,
-    "type": "line_update",
-    "lineId": 1,
-    "nextLineId": null,
-    "content": "Hello ALICE (still here)",
-    "timestamp": 1766786829
-  },
-  {
-    "scenarioId": 9,
-    "type": "char_rename",
-    "oldName": "ALICE",
-    "newName": "BOB",
-    "timestamp": 1766786850
-  },
-  {
-    "scenarioId": 8,
-    "type": "line_update",
-    "lineId": 2,
-    "nextLineId": null,
-    "content": "scenarij. Zelim napraviti liniju sa vise od 20 rijeci, jer tada moram dobiti dvije linije u editoru.",
-    "timestamp": 1766829888
-  },
-  {
-    "scenarioId": 8,
-    "type": "char_rename",
-    "oldName": "Lejla",
-    "newName": "Elvedina",
-    "timestamp": 1766836485
-  },
-  {
-    "scenarioId": 8,
-    "type": "char_rename",
-    "oldName": "Elvedina",
-    "newName": "NovaElvedina",
-    "timestamp": 1767126244
-  },
-  {
-    "scenarioId": 8,
-    "type": "char_rename",
-    "oldName": "NovaElvedina",
-    "newName": "TrecaElvedina",
-    "timestamp": 1767126431
-  },
-  {
-    "scenarioId": 8,
-    "type": "char_rename",
-    "oldName": "Elvedina",
-    "newName": "Elvedinaa",
-    "timestamp": 1767126450
-  },
-  {
-    "scenarioId": 7,
-    "type": "line_update",
-    "lineId": 1,
-    "nextLineId": null,
-    "content": "Upisala sam prvu liniju.Tim je danas upisao jos jednu liniju Emini Elvedini.",
-    "timestamp": 1767127398
-  },
-  {
-    "scenarioId": 11,
-    "type": "line_update",
-    "lineId": 1,
-    "nextLineId": null,
-    "content": "",
-    "timestamp": 1767180735
-  },
-  {
-    "scenarioId": 11,
-    "type": "line_update",
-    "lineId": 1,
-    "nextLineId": null,
-    "content": "Elvedina je upisala prvu liniju teksta.",
-    "timestamp": 1767180922
-  },
-  {
-    "scenarioId": 11,
-    "type": "line_update",
-    "lineId": 1,
-    "nextLineId": null,
-    "content": "Elvedina je upisala prvu liniju teksta.",
-    "timestamp": 1767180960
-  },
-  {
-    "scenarioId": 11,
-    "type": "line_update",
-    "lineId": 1,
-    "nextLineId": null,
-    "content": "Elvedina je upisala prvu liniju teksta. Zelim spasiti i drugu liniju teksta.",
-    "timestamp": 1767180977
-  },
-  {
-    "scenarioId": 11,
-    "type": "line_update",
-    "lineId": 1,
-    "nextLineId": 2,
-    "content": "Elvedina je upisala prvu liniju teksta Zelim spasiti i drugu liniju teksta Moram mati rijeci kkao bih imala dvije linije",
-    "timestamp": 1767181033
-  },
-  {
-    "scenarioId": 11,
-    "type": "line_update",
-    "lineId": 2,
-    "nextLineId": null,
-    "content": "teksta",
-    "timestamp": 1767181033
+    "oldName": "BOB",
+    "newName": "ROBERT",
+    "timestamp": 1736520100
   }
 ]
