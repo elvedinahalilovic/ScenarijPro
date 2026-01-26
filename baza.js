@@ -12,7 +12,7 @@ const Scenario = sequelize.define(
     id: { type: DataTypes.INTEGER, primaryKey: true, autoIncrement: true },
     title: { type: DataTypes.STRING, allowNull: false }
   },
-  { tableName: "scenarios", timestamps: false }
+  { tableName: "scenario", timestamps: false }
 );
 
 const Line = sequelize.define(
@@ -25,7 +25,7 @@ const Line = sequelize.define(
     scenarioId: { type: DataTypes.INTEGER, allowNull: false }
   },
   {
-    tableName: "lines",
+    tableName: "line",
     timestamps: false,
     indexes: [
       { unique: true, fields: ["scenarioId", "lineId"] } 
@@ -49,7 +49,7 @@ const Delta = sequelize.define(
 
     timestamp: { type: DataTypes.INTEGER, allowNull: false }
   },
-  { tableName: "deltas", timestamps: false }
+  { tableName: "delta", timestamps: false }
 );
 
 const Checkpoint = sequelize.define(
@@ -59,7 +59,7 @@ const Checkpoint = sequelize.define(
     scenarioId: { type: DataTypes.INTEGER, allowNull: false },
     timestamp: { type: DataTypes.INTEGER, allowNull: false }
   },
-  { tableName: "checkpoints", timestamps: false }
+  { tableName: "checkpoint", timestamps: false }
 );
 
 Scenario.hasMany(Line, { foreignKey: "scenarioId", onDelete: "CASCADE" });
